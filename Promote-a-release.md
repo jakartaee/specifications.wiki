@@ -1,0 +1,1 @@
+See instructions https://github.com/jakartaee/specification-tools/tree/master/promotion 
